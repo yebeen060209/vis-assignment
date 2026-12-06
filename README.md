@@ -1,6 +1,6 @@
 # 선행지표는 정말 경기를 앞서갈까?
 
-산업데이터시각화 개인 프로젝트 · 김예빈 (202501183)
+산업데이터시각화 개인 프로젝트
 
 **배포 URL**: https://vis-assignment-leading-indicator-kr.streamlit.app/
 
